@@ -2,7 +2,7 @@
 
 A responsive, role-based HR Leave Management Web Application designed to streamline employee leave requests, automated balance tracking, and manager approval workflows.
 
-🔗 **Live Demo:** https://github.io
+🔗 **Live Demo:https://github.io
 
 ##  Key Features
  **Role-Based Access Control (RBAC):** Seamless toggle between Employee Dashboard and Manager Approval Dashboard.
